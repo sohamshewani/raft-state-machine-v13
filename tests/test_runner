@@ -1,0 +1,10 @@
+#!/bin/sh
+
+# Compile the project
+make
+
+# Run unit tests
+make check
+
+# Run integration tests
+make integrate
